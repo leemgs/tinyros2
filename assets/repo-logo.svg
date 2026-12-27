@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="tinyros2 logo">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#062026"/><stop offset="1" stop-color="#0E4C5C"/></linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#06B6D4"/><stop offset="1" stop-color="#22D3EE"/></linearGradient>
+    <radialGradient id="g1" cx="0.86" cy="0.05" r="0.75"><stop offset="0" stop-color="#06B6D4" stop-opacity="0.42"/><stop offset="1" stop-color="#06B6D4" stop-opacity="0"/></radialGradient>
+    <radialGradient id="g2" cx="0.04" cy="1.05" r="0.65"><stop offset="0" stop-color="#22D3EE" stop-opacity="0.30"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></radialGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.3" fill="#FFFFFF" fill-opacity="0.07"/></pattern>
+    <clipPath id="round"><rect width="1280" height="320" rx="26"/></clipPath>
+  </defs>
+  <g clip-path="url(#round)">
+    <rect width="1280" height="320" fill="url(#bg)"/>
+    <rect width="1280" height="320" fill="url(#dots)"/>
+    <rect width="1280" height="320" fill="url(#g1)"/>
+    <rect width="1280" height="320" fill="url(#g2)"/>
+    <circle cx="1140" cy="30" r="150" fill="none" stroke="#22D3EE" stroke-opacity="0.22" stroke-width="2"/>
+    <circle cx="1140" cy="30" r="220" fill="none" stroke="#06B6D4" stroke-opacity="0.12" stroke-width="2"/>
+    <circle cx="40" cy="320" r="120" fill="none" stroke="#22D3EE" stroke-opacity="0.12" stroke-width="2"/>
+    <rect x="0" y="315" width="1280" height="5" fill="url(#acc)" opacity="0.9"/>
+  </g>
+  <circle cx="150" cy="160" r="104" fill="none" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="2"/>
+  <circle cx="150" cy="160" r="86" fill="url(#acc)"/>
+  <circle cx="150" cy="160" r="86" fill="none" stroke="#FFFFFF" stroke-opacity="0.30" stroke-width="2"/>
+  <circle cx="150" cy="160" r="78" fill="none" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1.5"/>
+  <g transform="translate(98,108) scale(1.04)" fill="none" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"><rect x="24" y="28" width="52" height="44" rx="10"/><circle cx="39" cy="48" r="4" fill="#fff" stroke="none"/><circle cx="61" cy="48" r="4" fill="#fff" stroke="none"/><path d="M50 28V16"/><circle cx="50" cy="12" r="4"/><path d="M38 60H62"/><path d="M24 44H14M76 44H86"/></g>
+  <text x="1244" y="52" text-anchor="end" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="15" fill="#FFFFFF" fill-opacity="0.42">github.com/leemgs/tinyros2</text>
+  <text x="272" y="122" font-family="'Pretendard','Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="60" font-weight="800" fill="#FFFFFF" letter-spacing="-0.5">tinyros2</text>
+  <text x="272" y="188" font-family="'Pretendard','Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="26" font-weight="500" fill="#E5E7EB" fill-opacity="0.92">TinyROS2 — Linux 커널의 메모리·바이너리 크기를 줄이는 2017년 프로젝트</text>
+  <rect x="272.0" y="252" width="112.4" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.16"/><text x="285.0" y="273" font-family="'Pretendard','Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="15" fill="#CBD5E1">linux-kernel</text><rect x="392.4" y="252" width="156.2" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.16"/><text x="405.4" y="273" font-family="'Pretendard','Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="15" fill="#CBD5E1">memory-footprint</text><rect x="556.6" y="252" width="87.2" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.16"/><text x="569.6" y="273" font-family="'Pretendard','Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="15" fill="#CBD5E1">robotics</text>
+</svg>
